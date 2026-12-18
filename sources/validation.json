@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-16",
+  "status": "passed",
+  "modules": 24,
+  "flows": 168,
+  "ai_tasks": 48,
+  "core_rq": 120,
+  "ai_rq": 480,
+  "python_snippets": 26,
+  "xml_snippets": 1,
+  "links": 478,
+  "scope": "Document clone, IDs, local links, Python AST and XML parsing only; Odoo add-ons/runtime not deployed or tested."
+}

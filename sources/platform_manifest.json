@@ -1,0 +1,420 @@
+{
+  "review_date": "2026-12-16",
+  "baseline": "Odoo 19.0",
+  "public_addon_inventory_count": 650,
+  "sources": [
+    {
+      "id": "sale_manifest",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/sale_management/__manifest__.py",
+      "sha256": "49b8dd9441dfa53a992d3e1bed884ec5a7cb39836985135386c221e90da892c9",
+      "bytes": 2404
+    },
+    {
+      "id": "sale_order",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/sale/models/sale_order.py",
+      "sha256": "1dbf5ac9415afb29622a85ae569d120f15d8e3b10b852cba01617e99e3bdda35",
+      "bytes": 101556
+    },
+    {
+      "id": "sale_view",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/sale/views/sale_order_views.xml",
+      "sha256": "d6babae1d764e017636dc4498da5f01e0650535bcb3dc6cc14116691f71e2543",
+      "bytes": 69477
+    },
+    {
+      "id": "groups",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/odoo/addons/base/models/res_groups.py",
+      "sha256": "50cbd6d8b63f9df6b26386a0ae3e92005086377b71d2f69cf9e910cbd8f5654a",
+      "bytes": 19312
+    },
+    {
+      "id": "project_task",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/project/models/project_task.py",
+      "sha256": "d57e840f5a8a0d09e5b5b0c9f3160431838dac3fa36c1dc78ce38c1549b0eaef",
+      "bytes": 113843
+    },
+    {
+      "id": "hr_employee",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/hr/models/hr_employee.py",
+      "sha256": "1ae6e1e1b11665edbba207e40a8130d05b9d888f5d7c9ea71bf1df41232aa3ab",
+      "bytes": 102035
+    },
+    {
+      "id": "orm",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/odoo/orm/models.py",
+      "sha256": "6ab1737680d60c2b06f573777f0144e756fedab9e0192605afa346ddee07709b",
+      "bytes": 320944
+    },
+    {
+      "id": "odoo_manifest_docs",
+      "url": "https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/reference/backend/module.rst",
+      "sha256": "63140c8faee298642078b79c4f05edcf30eebe4f38d4db3b621bce7342c528b0",
+      "bytes": 6352,
+      "models": []
+    },
+    {
+      "id": "odoo_security_docs",
+      "url": "https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/reference/backend/security.rst",
+      "sha256": "0287523828a5b99f37ce97420393f24817253d4d8e9afe74770881be7ccd02e3",
+      "bytes": 22445,
+      "models": []
+    },
+    {
+      "id": "odoo_testing_docs",
+      "url": "https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/reference/backend/testing.rst",
+      "sha256": "5165628f1b5e1e4b086c682710d69a754bc1618f5724a6467e92d55eca6f9c86",
+      "bytes": 25577,
+      "models": []
+    },
+    {
+      "id": "odoo_inheritance_docs",
+      "url": "https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/tutorials/server_framework_101/12_inheritance.rst",
+      "sha256": "c763f3f28f69eb5dd6d86dcdb1a975f3bc8a4b7bb4ceb97317ae960bffd839f3",
+      "bytes": 10398,
+      "models": [
+        "test_model",
+        "test_model"
+      ]
+    },
+    {
+      "id": "odoo_actions_docs",
+      "url": "https://raw.githubusercontent.com/odoo/documentation/19.0/content/developer/reference/backend/actions.rst",
+      "sha256": "e81424fc92ccaaabc5e95ec786da98203df717bc40a4e73286974747e0f43dc5",
+      "bytes": 19344,
+      "models": []
+    },
+    {
+      "id": "queue_readme",
+      "url": "https://raw.githubusercontent.com/OCA/queue/19.0/queue_job/README.rst",
+      "sha256": "a4a0c502f3a4baccce09312c0a6349dab39903799019547ea14b5aa91faad8e1",
+      "bytes": 29958,
+      "models": [
+        "my.model",
+        "my.other.model"
+      ]
+    },
+    {
+      "id": "queue_manifest",
+      "url": "https://raw.githubusercontent.com/OCA/queue/19.0/queue_job/__manifest__.py",
+      "sha256": "53839230f5b3d2067caa7bb2fc44abe15382a09abe231adc62c39573f5a37f87",
+      "bytes": 1226,
+      "models": []
+    },
+    {
+      "id": "account_move",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/account/models/account_move.py",
+      "sha256": "66fc307e2f349a45461d1c09f1ece5ba83cb05dc508a5a49186c73b4b5f9d595",
+      "bytes": 370039,
+      "models": [
+        "account.move",
+        "res.company",
+        "account.move.line",
+        "move_id",
+        "account.partial.reconcile"
+      ]
+    },
+    {
+      "id": "crm_lead",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/crm/models/crm_lead.py",
+      "sha256": "1aebe0388e13ca1d7b581cd956a2845351ddebb4dab0d674cc1f8cfed94715e6",
+      "bytes": 147341,
+      "models": [
+        "crm.lead"
+      ]
+    },
+    {
+      "id": "purchase_order",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/purchase/models/purchase_order.py",
+      "sha256": "95cd2b67f72f32ce0e94a985404b86a9bd560c9dbd68767e1c69bb8f1c33fc78",
+      "bytes": 68050,
+      "models": [
+        "purchase.order",
+        "res.country",
+        "purchase.order"
+      ]
+    },
+    {
+      "id": "stock_picking",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/stock/models/stock_picking.py",
+      "sha256": "1e7c6a705ac72ac294d089273cdc6726f8015f61d71b35ec69af67915bcf522b",
+      "bytes": 113861,
+      "models": [
+        "stock.picking.type",
+        "Barcode",
+        "stock.picking"
+      ]
+    },
+    {
+      "id": "pos_order",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/point_of_sale/models/pos_order.py",
+      "sha256": "96f9898835ea6a6b25be0aa893ee62daf5f670b6282edb21963a3c7ede88007c",
+      "bytes": 107946,
+      "models": [
+        "pos.order",
+        "res.users",
+        "account.fiscal.position",
+        "pos.order.line",
+        "product_id"
+      ]
+    },
+    {
+      "id": "mail_channel",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/mail/models/discuss/discuss_channel.py",
+      "sha256": "ae63f90a212121e3a7e0624d351087da705ecf52986634b81be52e0bd9daf870",
+      "bytes": 85997,
+      "models": [
+        "discuss.channel"
+      ]
+    },
+    {
+      "id": "website_page",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/website/models/website_page.py",
+      "sha256": "5037d787b8b9d0f4aad2a2d71a550a31714062a6aabab491f403835c5ab593be",
+      "bytes": 23364,
+      "models": [
+        "website.page"
+      ]
+    },
+    {
+      "id": "mailing",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/mass_mailing/models/mailing.py",
+      "sha256": "d3bd67361082b04eb3fd8de594bc86ad9f49c10646306917796f8e65ff093acf",
+      "bytes": 73928,
+      "models": [
+        "mailing.mailing",
+        "subject"
+      ]
+    },
+    {
+      "id": "mrp_production",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/mrp/models/mrp_production.py",
+      "sha256": "96c9dec979d89cb5720e50831ed45edcc01c4e55a0b70ab693563b9d47c06e53",
+      "bytes": 172646,
+      "models": [
+        "mrp.production.group",
+        "mrp.production",
+        "date_start",
+        ", "
+      ]
+    },
+    {
+      "id": "hr_version",
+      "url": "https://raw.githubusercontent.com/odoo/odoo/19.0/addons/hr/models/hr_version.py",
+      "sha256": "6c8929102ebf2903b4578cbf2b22fb4b4c1262b79973d10dc4330f588c54cc49",
+      "bytes": 34588,
+      "models": [
+        "hr.version",
+        "name"
+      ]
+    }
+  ],
+  "module_mapping": {
+    "Accounting": {
+      "public_dependencies": [
+        "account"
+      ],
+      "native_or_proposed_models": "account.move / account.move.line",
+      "custom_addon": "erp_accounting_student",
+      "limits": "Dùng account cho bút toán; đối chiếu account_accountant/reporting nếu bản cài có phần mở rộng tương ứng. Không tự tuyên bố đủ kế toán/thuế chỉ vì cài account."
+    },
+    "Knowledge": {
+      "public_dependencies": [
+        "base",
+        "mail"
+      ],
+      "native_or_proposed_models": "App Knowledge nếu bản cài có; hoặc model mới erp.knowledge.article",
+      "custom_addon": "erp_knowledge_student",
+      "limits": "knowledge không có trong kho Community public đã kiểm tra. Chốt app có quyền dùng hoặc tự xây model bài tri thức; tên model/XML ID của app ngoài public phải xác minh ở G0."
+    },
+    "Sign": {
+      "public_dependencies": [
+        "base",
+        "mail"
+      ],
+      "native_or_proposed_models": "App Sign nếu bản cài có; hoặc model mới erp.sign.review",
+      "custom_addon": "erp_sign_student",
+      "limits": "sign không có trong kho Community public đã kiểm tra. Bản tự xây chỉ được gọi là review/tuyến ký khi chưa có cơ chế chứng minh chữ ký và chứng cứ hợp lệ."
+    },
+    "CRM": {
+      "public_dependencies": [
+        "crm"
+      ],
+      "native_or_proposed_models": "crm.lead",
+      "custom_addon": "erp_crm_student",
+      "limits": "Giữ pipeline/lead của crm; custom thêm đề nghị AI, trace và review thay vì tạo một bảng lead độc lập."
+    },
+    "Studio": {
+      "public_dependencies": [
+        "base",
+        "web"
+      ],
+      "native_or_proposed_models": "ir.model / ir.model.fields / ir.ui.view; app Studio nếu bản cài có",
+      "custom_addon": "erp_studio_student",
+      "limits": "web_studio không có trong kho public đã kiểm tra. Nhánh Community dùng DSL allowlist và sandbox riêng, không nhận Python/SQL tùy ý hoặc tuyên bố đầy đủ Studio."
+    },
+    "Subscriptions": {
+      "public_dependencies": [
+        "base",
+        "mail",
+        "sale_management"
+      ],
+      "native_or_proposed_models": "App Subscriptions nếu có; hoặc erp.subscription và liên kết sale.order",
+      "custom_addon": "erp_subscriptions_student",
+      "limits": "sale_subscription không có trong kho public đã kiểm tra. Xác nhận app có quyền dùng; nếu tự xây, phải giữ unique kỳ phí và tích hợp invoice, không gọi mọi sale.order là subscription."
+    },
+    "AI": {
+      "public_dependencies": [
+        "base",
+        "mail"
+      ],
+      "native_or_proposed_models": "Model mới erp.ai.collection / erp.ai.document.version / erp.ai.answer / erp.ai.run",
+      "custom_addon": "erp_local_ai",
+      "limits": "ai không có trong kho public đã kiểm tra. Tự xây pipeline Qwen 2.5/RAG, reranker/verifier; không dùng provider AI thương mại để thay phần học."
+    },
+    "POS": {
+      "public_dependencies": [
+        "point_of_sale"
+      ],
+      "native_or_proposed_models": "pos.order / pos.order.line",
+      "custom_addon": "erp_pos_student",
+      "limits": "Mở rộng POS app và model có sẵn; thay đổi UI POS cần đối chiếu Owl/assets của 19.0, không chỉ thêm một form backend rồi nhận đủ POS."
+    },
+    "Discuss": {
+      "public_dependencies": [
+        "mail"
+      ],
+      "native_or_proposed_models": "discuss.channel / mail.message",
+      "custom_addon": "erp_discuss_student",
+      "limits": "Dùng mail/Discuss và quyền kênh; không tạo chat song song làm mất quyền message/attachment gốc."
+    },
+    "Documents": {
+      "public_dependencies": [
+        "base",
+        "mail"
+      ],
+      "native_or_proposed_models": "ir.attachment; app Documents nếu có hoặc erp.document.folder/version mới",
+      "custom_addon": "erp_documents_student",
+      "limits": "documents không có trong kho public đã kiểm tra. Không coi access_token/public attachment là ACL nội bộ; chốt storage, phiên bản và retention trước code."
+    },
+    "Project": {
+      "public_dependencies": [
+        "project"
+      ],
+      "native_or_proposed_models": "project.project / project.task",
+      "custom_addon": "erp_project_student",
+      "limits": "Mở rộng task, dependency và milestone có trong bản cài; kiểm tra tên field/state thực, không ghi đè native state bằng nhãn luồng tài liệu."
+    },
+    "Timesheets": {
+      "public_dependencies": [
+        "hr_timesheet",
+        "project"
+      ],
+      "native_or_proposed_models": "account.analytic.line",
+      "custom_addon": "erp_timesheets_student",
+      "limits": "Giữ liên kết task/project và giờ analytic; tuyến duyệt/khóa/correction riêng cần policy, không sửa entry đã invoice âm thầm."
+    },
+    "Invoicing": {
+      "public_dependencies": [
+        "account"
+      ],
+      "native_or_proposed_models": "account.move với loại invoice/bill; account.payment",
+      "custom_addon": "erp_invoicing_student",
+      "limits": "Phân biệt model bút toán chung và move_type hóa đơn; dùng wizard/action chuẩn để post/reconcile/credit note, không write state trực tiếp."
+    },
+    "Planning": {
+      "public_dependencies": [
+        "base",
+        "mail",
+        "resource"
+      ],
+      "native_or_proposed_models": "App Planning nếu có; hoặc model mới erp.planning.slot",
+      "custom_addon": "erp_planning_student",
+      "limits": "planning không có trong kho public đã kiểm tra. Tự xây lịch khi chọn Community; ressource/ca/nghỉ/chứng chỉ phải chốt, không gọi greedy ranking là toàn bộ optimizer."
+    },
+    "Helpdesk": {
+      "public_dependencies": [
+        "base",
+        "mail"
+      ],
+      "native_or_proposed_models": "App Helpdesk nếu có; hoặc model mới erp.helpdesk.ticket",
+      "custom_addon": "erp_helpdesk_student",
+      "limits": "helpdesk không có trong kho public đã kiểm tra. Tự xây ticket/SLA nếu không có app phù hợp, không đổi tên project.task để giả đã đủ helpdesk."
+    },
+    "Ecommerce": {
+      "public_dependencies": [
+        "website_sale"
+      ],
+      "native_or_proposed_models": "sale.order / sale.order.line / website",
+      "custom_addon": "erp_ecommerce_student",
+      "limits": "Kế thừa checkout/catalog có sẵn; kiểm tra portal/public scope, idempotency payment và cart price phía server."
+    },
+    "Website": {
+      "public_dependencies": [
+        "website"
+      ],
+      "native_or_proposed_models": "website.page / ir.ui.view",
+      "custom_addon": "erp_website_student",
+      "limits": "Kế thừa QWeb/template bằng inherit_id/xpath; không đưa HTML/JS do model sinh vào public website khi chưa sanitize/review."
+    },
+    "EmailMarketing": {
+      "public_dependencies": [
+        "mass_mailing"
+      ],
+      "native_or_proposed_models": "mailing.mailing / mailing.contact",
+      "custom_addon": "erp_email_marketing_student",
+      "limits": "Dùng mailing/unsubscribe/suppression của bản cài. Demo không gửi thư thật; không bypass opt-out trong cron hoặc model AI."
+    },
+    "Purchase": {
+      "public_dependencies": [
+        "purchase",
+        "purchase_stock"
+      ],
+      "native_or_proposed_models": "purchase.order / purchase.order.line",
+      "custom_addon": "erp_purchase_student",
+      "limits": "Dùng RFQ/PO/receipt/invoice gốc; tolerance/approval/3-way policy phải xác nhận và thể hiện sai lệch."
+    },
+    "Inventory": {
+      "public_dependencies": [
+        "stock"
+      ],
+      "native_or_proposed_models": "stock.picking / stock.move / stock.quant",
+      "custom_addon": "erp_inventory_student",
+      "limits": "Dùng move/reservation/valuation chuẩn; không sửa stock.quant bằng raw SQL hoặc write balance để làm demo khớp."
+    },
+    "Manufacturing": {
+      "public_dependencies": [
+        "mrp"
+      ],
+      "native_or_proposed_models": "mrp.bom / mrp.production",
+      "custom_addon": "erp_manufacturing_student",
+      "limits": "Dùng BoM/MO/work order có sẵn, đối chiếu Quality app của edition nếu cần; validator ảnh không tự giải phóng lô."
+    },
+    "Sales": {
+      "public_dependencies": [
+        "sale_management",
+        "sale_stock"
+      ],
+      "native_or_proposed_models": "sale.order / sale.order.line",
+      "custom_addon": "erp_sales_student",
+      "limits": "Giữ quotation/order/invoice/stock native; dùng inherited field/view và action chuẩn, không tạo sale.order shadow hoặc tự sửa state thành sale."
+    },
+    "Employees": {
+      "public_dependencies": [
+        "hr",
+        "hr_holidays",
+        "hr_skills"
+      ],
+      "native_or_proposed_models": "hr.employee / hr.version",
+      "custom_addon": "erp_employees_student",
+      "limits": "Odoo 19 public dùng hr.version; không sao chép dependency hr_contract hoặc field contracts của 18 khi chưa đối chiếu. Consent/PII/leave/đào tạo theo quyền."
+    },
+    "Dashboard": {
+      "public_dependencies": [
+        "spreadsheet_dashboard"
+      ],
+      "native_or_proposed_models": "Dashboard/spreadsheet native; model KPI snapshot mới khi cần",
+      "custom_addon": "erp_dashboard_student",
+      "limits": "Chốt native model/XML ID trong bản cài. Dashboard sharing không tự cấp quyền dữ liệu; KPI/forecast phải drill-down về cùng snapshot."
+    }
+  }
+}
