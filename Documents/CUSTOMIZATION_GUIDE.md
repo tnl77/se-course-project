@@ -1,10 +1,10 @@
 # Hướng dẫn custom Odoo cho nhóm sinh viên
 
-Ngày lập: 16/12/2026. Baseline: **Odoo 19.0 self-hosted + PostgreSQL**. Bắt buộc đọc cùng REQUIREMENTS.md, AI_REQUIREMENTS_STANDARD.md và CUSTOMIZATION.md của module trước khi code.
+Ngày lập: 16/12/2026. Baseline: **Odoo 19.0 self-hosted + PostgreSQL**. Bắt buộc đọc cùng [REQUIREMENTS.md](../REQUIREMENTS.md), [AI_REQUIREMENTS_STANDARD.md](../AI_REQUIREMENTS_STANDARD.md) và CUSTOMIZATION.md của module trước khi code.
 
 ## 1. Quy trình nhóm
 
-- SV viết add-on riêng `custom_addons/erp_<module>_student`, kế thừa model/view native.
+- SV viết add-on riêng `src/addons/erp_<module>_student`, kế thừa model/view native.
 - **Chỉ Leader được push/merge/tag trên repository gốc của đồ án**. SV làm trên fork, PR có FR/MF/RQ, nguồn, diff và kết quả kiểm tra.
 - G0 chốt edition, version, dependencies và native/custom/AI. App không có trong kho public được ghi rõ; chỉ thêm dependency khi bản cài thực sự có và có quyền sử dụng.
 - Mỗi phân hệ có 7 main flow và 2 task AI tự train. Cài app native rồi chụp màn hình chưa hoàn thành phần custom/AI.
@@ -13,7 +13,7 @@ Ngày lập: 16/12/2026. Baseline: **Odoo 19.0 self-hosted + PostgreSQL**. Bắt
 ## 2. Khai báo và cấu trúc add-on
 
 ```text
-custom_addons/erp_sales_student/
+src/addons/erp_sales_student/
 ├── __init__.py
 ├── __manifest__.py
 ├── models/__init__.py
@@ -109,7 +109,7 @@ Tiền theo field/currency/rounding của Odoo và policy đã chốt, không c�
 
 ## 6. AI tự build và không gọi API bên thứ ba
 
-Áp dụng [chuẩn AI](AI_REQUIREMENTS_STANDARD.md): dataset/nhãn/split, train/fine-tune tham số, checkpoint, hai baseline, hai ablation, metric/slices/CI, model card và tích hợp.
+Áp dụng [chuẩn AI](../AI_REQUIREMENTS_STANDARD.md): dataset/nhãn/split, train/fine-tune tham số, checkpoint, hai baseline, hai ablation, metric/slices/CI, model card và tích hợp.
 
 Nguồn tham khảo có thể dùng cloud, nhưng target chỉ dùng model nhóm tự vận hành, gồm Qwen 2.5/embedding/rerank/OCR/verifier/judge. Không bật provider/server action/AI field tự gọi dịch vụ ngoài. Adapter Odoo chỉ gọi service nội bộ đã allowlist, validate schema/output và lưu proposal có người duyệt. Chạy offline và nộp deny-egress/trace theo LOCAL-01..03; boolean config không chứng minh đã chặn mạng.
 
@@ -130,6 +130,6 @@ Test install mới/upgrade, dữ liệu cũ, queue, quyền và rollback. Không
 
 ## 8. PR và nghiệm thu
 
-Nộp mapping native/custom/AI, FR/MF/RQ/AC, edition/nguồn, manifest/dependencies/import, model/view/XML ID, effective groups/ACL/rules/company, demo, queue, migration, tests, model artifacts và runbook. Leader review rồi tích hợp theo [mẫu PR](PULL_REQUEST_TEMPLATE.md).
+Nộp mapping native/custom/AI, FR/MF/RQ/AC, edition/nguồn, manifest/dependencies/import, model/view/XML ID, effective groups/ACL/rules/company, demo, queue, migration, tests, model artifacts và runbook. Leader review rồi tích hợp theo [mẫu PR](../PULL_REQUEST_TEMPLATE.md).
 
 Các snippet được kiểm tra cú pháp; chưa có bằng chứng cài add-on hoặc test trong Odoo instance. Xem IMPLEMENTATION_AUDIT.md để biết trạng thái thực tế.

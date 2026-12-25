@@ -1,0 +1,20 @@
+name: odoo-lab
+
+services:
+  web:
+    image: odoo:19.0
+    ports:
+      - "127.0.0.1:${ODOO_HTTP_PORT:-8069}:8069"
+    environment:
+      HOST: ${ODOO_DB_HOST:-host.docker.internal}
+      PORT: "${ODOO_DB_PORT:-5432}"
+      USER: ${ODOO_DB_USER:-odoo}
+      PASSWORD: ${ODOO_DB_PASSWORD:?Set database password}
+    volumes:
+      - odoo_data:/var/lib/odoo
+      - ./config/odoo.conf:/etc/odoo/odoo.conf:ro
+      - ./addons:/mnt/extra-addons
+    restart: unless-stopped
+
+volumes:
+  odoo_data:
