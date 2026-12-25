@@ -1,6 +1,6 @@
 # Odoo — Chuẩn yêu cầu và nghiệm thu AI do sinh viên tự xây dựng
 
-Bản chuyển thể Odoo 19.0 · 16/12/2026 · **Bắt buộc**, cùng [hướng dẫn custom](CUSTOMIZATION_GUIDE.md) và [bộ yêu cầu chung](REQUIREMENTS.md).
+Bản chuyển thể Odoo 19.0 · 16/12/2026 · **Bắt buộc**, cùng [hướng dẫn custom](Documents/CUSTOMIZATION_GUIDE.md) và [bộ yêu cầu chung](REQUIREMENTS.md).
 
 ## 1. Phạm vi và cách đọc RQ
 

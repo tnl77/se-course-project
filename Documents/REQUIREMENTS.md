@@ -1,6 +1,6 @@
 # Odoo — Bộ yêu cầu Tài liệu (Documents)
 
-> **Bắt buộc đọc trước khi làm:** [Custom Odoo](../CUSTOMIZATION_GUIDE.md), [kế hoạch custom phân hệ](CUSTOMIZATION.md), [chuẩn AI](../AI_REQUIREMENTS_STANDARD.md), [nguồn](../REFERENCE_SOURCES.md), [ví dụ](EXAMPLES.md). Chỉ Leader tích hợp repo gốc.
+> **Bắt buộc đọc trước khi làm:** [Custom Odoo](CUSTOMIZATION_GUIDE.md), [kế hoạch custom phân hệ](CUSTOMIZATION.md), [chuẩn AI](../AI_REQUIREMENTS_STANDARD.md), [nguồn](../REFERENCE_SOURCES.md), [ví dụ](EXAMPLES.md). Chỉ Leader tích hợp repo gốc.
 
 - Ngày chuyển thể: 16/12/2026; baseline kỹ thuật Odoo 19.0; giữ mã FR/MF/RQ/AC từ nguồn để truy vết.
 - Nguồn chuyển thể: [bộ yêu cầu ERP.Core gốc](../../Modules/Documents/REQUIREMENTS.md). Nguồn này là provenance, không phải hướng dẫn runtime Odoo.

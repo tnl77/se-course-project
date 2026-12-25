@@ -1,12 +1,12 @@
 # Documents — Kế hoạch custom Odoo và khai báo bắt buộc
 
-Đọc [yêu cầu](REQUIREMENTS.md) và [hướng dẫn chung](../CUSTOMIZATION_GUIDE.md) trước khi làm. Bản kế hoạch này mô tả phần cần hiện thực, chưa phải khai báo app đã cài.
+Đọc [yêu cầu](REQUIREMENTS.md) và [hướng dẫn chung](CUSTOMIZATION_GUIDE.md) trước khi làm. Bản kế hoạch này mô tả phần cần hiện thực, chưa phải khai báo app đã cài.
 
 ## 1. Native, custom và edition
 
 | Thành phần | Phạm vi |
 | --- | --- |
-| Add-on nhóm | `erp_documents_student` trong `custom_addons/` |
+| Add-on nhóm | `erp_documents_student` trong `src/addons/` |
 | Public dependencies đã đối chiếu 19.0 | base, mail |
 | Chứng từ/model native hoặc đề xuất mới | ir.attachment; app Documents nếu có hoặc erp.document.folder/version mới |
 | Phần có sẵn cần dùng | Đọc/tạo và chuyển trạng thái bằng ORM/action native có quyền; xác minh chức năng cụ thể trên edition cài. |

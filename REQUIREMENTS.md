@@ -2,7 +2,7 @@
 
 Bản chuyển thể ngày 16/12/2026 từ bộ ERP.Core. Baseline custom Odoo 19.0. Có **168 main flow, 48 task AI, 120 RQ-CORE và 480 RQ-AI**; mỗi module có 4 file Markdown riêng.
 
-**Bắt buộc đọc:** [custom Odoo](CUSTOMIZATION_GUIDE.md), [chuẩn AI](AI_REQUIREMENTS_STANDARD.md), [nguồn](REFERENCE_SOURCES.md), [hiện trạng](IMPLEMENTATION_AUDIT.md). Chỉ Leader tích hợp repo gốc.
+**Bắt buộc đọc:** [custom Odoo](Documents/CUSTOMIZATION_GUIDE.md), [chuẩn AI](AI_REQUIREMENTS_STANDARD.md), [nguồn](REFERENCE_SOURCES.md), [hiện trạng](IMPLEMENTATION_AUDIT.md). Chỉ Leader tích hợp repo gốc.
 
 | Module | Native/public dependencies | Hai chức năng AI | Bộ tài liệu |
 | --- | --- | --- | --- |
